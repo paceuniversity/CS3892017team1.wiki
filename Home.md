@@ -1,6 +1,6 @@
 Wiki Template
 
-App name: PrepingForChina
+App name: PreppingForChina
 Team 
 •	Jackson, Luke, Eiman, Hana
 •	Pictures
