@@ -1,6 +1,8 @@
 # Prep4China
 
 ## **Pictures**
+http://i.imgur.com/QwN5DWc.png
+
 
 ## **Team**
 * Hana: hs20139n@pace.edu, Product Owner, dev/tester
