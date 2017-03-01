@@ -2,9 +2,9 @@
 
 ## **Pictures**
 Jackson
-![](http://i.imgur.com/QwN5DWc.png)
+![](http://i.imgur.com/QwN5DWc.png =250x250)
 Hana
-![](http://i.imgur.com/vK6lGtT.jpg)
+![](http://i.imgur.com/vK6lGtT.jpg =250x250)
 
 
 ## **Team**
