@@ -3,6 +3,7 @@
 ## **Pictures**
 Jackson
 ![](http://i.imgur.com/QwN5DWc.png =250x250)
+<img src="http://i.imgur.com/QwN5DWc.png" alt="alt text" width="250" height="250">
 Hana
 ![](http://i.imgur.com/vK6lGtT.jpg =250x250)
 
