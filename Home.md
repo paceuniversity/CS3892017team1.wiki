@@ -1,7 +1,7 @@
 # Prep4China
 
 ## **Pictures**
-http://i.imgur.com/QwN5DWc.png
+![](http://i.imgur.com/QwN5DWc.png)
 
 
 ## **Team**
