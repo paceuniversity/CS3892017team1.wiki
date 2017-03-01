@@ -4,7 +4,7 @@
 Jackson
 ![](http://i.imgur.com/QwN5DWc.png)
 Hana
-![](http://imgur.com/vK6lGtT)
+![](http://i.imgur.com/vK6lGtT.jpg)
 
 
 ## **Team**
