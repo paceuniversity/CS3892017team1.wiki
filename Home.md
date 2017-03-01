@@ -12,7 +12,7 @@ Hana
 Eiman
 <img src="URL" alt="alt text" width="250" height="250">
 Luke
-<img src="http://imgur.com/a/GYljw" alt="alt text" width="250" height="250">
+<img src="http://i.imgur.com/IENJcKM.jpg" alt="alt text" width="250" height="250">
 
 ## **Team**
 * Hana: hs20139n@pace.edu, Product Owner, dev/tester
