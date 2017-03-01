@@ -5,6 +5,10 @@ Jackson
 <img src="http://i.imgur.com/QwN5DWc.png" alt="alt text" width="250" height="250">
 Hana
 <img src="http://i.imgur.com/vK6lGtT.jpg" alt="alt text" width="250" height="250">
+Eiman
+<img src="URL" alt="alt text" width="250" height="250">
+Luke
+<img src="URL" alt="alt text" width="250" height="250">
 
 ## **Team**
 * Hana: hs20139n@pace.edu, Product Owner, dev/tester
