@@ -1,21 +1,12 @@
 # Prep4China
 
-## **Team**
-Jackson, Luke, Eiman, Hana
-
 ## **Pictures**
 
-## **Emails**
-* Jackson: jh69482n@pace.edu
-* Luke: ld31080n@pace.edu
-* Eiman: ea23287n@pace.edu
-* Hana: hs20139n@pace.edu
-
-## **Roles**
-* Jackson: Scrum Master, dev/tester
-* Luke: Auditor, dev/tester
-* Eiman: Content Manager, dev/tester
-* Hana: Product Owner, dev/tester
+## **Team**
+* Hana: hs20139n@pace.edu, Product Owner, dev/tester
+* Jackson: jh69482n@pace.edu, Scrum Master, dev/tester
+* Luke: ld31080n@pace.edu, Auditor, dev/tester
+* Eiman: ea23287n@pace.edu, Content Manager, dev/tester
 
 ## **App Description**
 The app will be directed towards the younger generation visiting China. This app will provide interesting activities and a way to learn mandarin phrases. 
