@@ -62,11 +62,11 @@ Reflection on the process used during the project (to be done at the end of the 
 
 ## **Communications**
 Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-Slack
-Class
+*	Slack
+*	Class
 
 ## **Tools**
 •	List of tools for the project organized by Project Management, Technical and Communications tools
-Google Docs
-Android Studio
-GitHub
+*	Google Docs
+*	Android Studio
+*	GitHub
