@@ -27,7 +27,7 @@ The app will be directed towards the younger generation visiting China. This app
 https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit
 
 ## **Calendar**
-Link to the calendar
+https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York
 
 ## **Product Backlog**
 Link to the‘Product Backlog’
