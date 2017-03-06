@@ -31,6 +31,7 @@ https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40grou
 
 ## **Product Backlog**
 https://docs.google.com/spreadsheets/d/1Saza3eNxHlmFdCP3jWy_LpQ8PvAbUBe_44Z4GgVm_18/edit#gid=0
+https://docs.google.com/document/d/1ZpH3G8yi1heUlUQLUR3b6RX9Qys1gY_QUq9MkTMX1yU/edit
 
 ## **Architecture & Design**
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
