@@ -27,13 +27,13 @@ The app will be directed towards the younger generation visiting China. This app
 https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit
 
 ## **Calendar**
-https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York
+<a href="https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York"> Calendar </a>
 
 ## **Product Backlog**
-https://docs.google.com/spreadsheets/d/1Saza3eNxHlmFdCP3jWy_LpQ8PvAbUBe_44Z4GgVm_18/edit#gid=0
+<a href="https://docs.google.com/spreadsheets/d/1Saza3eNxHlmFdCP3jWy_LpQ8PvAbUBe_44Z4GgVm_18/edit#gid=0"> Product Backlog </a>
 
 ## **Requirements Discovery**
-https://docs.google.com/document/d/1ZpH3G8yi1heUlUQLUR3b6RX9Qys1gY_QUq9MkTMX1yU/edit
+<a href="https://docs.google.com/document/d/1ZpH3G8yi1heUlUQLUR3b6RX9Qys1gY_QUq9MkTMX1yU/edit"> Requirements </a>
 
 ## **Architecture & Design**
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
@@ -51,7 +51,7 @@ Organized in inverse chronological order with the names of the developer who sub
 ## **Demo & Retrospectives (the demo has a video)**
 
 ## **Code**
-o	Link to the code. Be sure that all team members contribute to the code.
+Link to the code. Be sure that all team members contribute to the code.
 
 ## **Testing**
 *	Link to bug reports organized by sprint
