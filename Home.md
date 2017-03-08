@@ -15,10 +15,10 @@ Luke
 <img src="http://i.imgur.com/IENJcKM.jpg" alt="alt text" width="250" height="250">
 
 ## **Team**
-* Hana: hs20139n@pace.edu, Product Owner, dev/tester
-* Jackson: jh69482n@pace.edu, Scrum Master, dev/tester
-* Luke: ld31080n@pace.edu, Auditor, dev/tester
-* Eiman: ea23287n@pace.edu, Content Manager, dev/tester
+* Hana: hs20139n@pace.edu, Product Owner, Developer and Tester
+* Jackson: jh69482n@pace.edu, Scrum Master, Developer and Tester
+* Luke: ld31080n@pace.edu, Auditor, Developer and Tester
+* Eiman: ea23287n@pace.edu, Content Manager, Developer and Tester
 
 ## **App Description**
 The app will be directed towards the younger generation visiting China. This app will provide interesting activities and a way to learn mandarin phrases. 
