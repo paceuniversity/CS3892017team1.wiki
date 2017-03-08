@@ -24,7 +24,7 @@ Luke
 The app will be directed towards the younger generation visiting China. This app will provide interesting activities and a way to learn mandarin phrases. 
 
 ## **Idea Proposal**
-https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit
+<a href="https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit">Idea Proposal</a>
 
 ## **Calendar**
 <a href="https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York"> Calendar </a>
