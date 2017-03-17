@@ -63,12 +63,11 @@ Link to the code. Be sure that all team members contribute to the code.
 Reflection on the process used during the project (to be done at the end of the semester)
 
 ## **Communications**
-Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
 *	Slack
-*	Class
+*	In-Class meetings
+*	Skype
 
 ## **Tools**
-•	List of tools for the project organized by Project Management, Technical and Communications tools
 *	Google Docs
 *	Android Studio
 *	GitHub
