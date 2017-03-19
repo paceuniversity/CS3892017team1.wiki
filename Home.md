@@ -36,6 +36,7 @@ ChinaGoer is an app for any tourist to use while visiting Beijing. It will teach
 
 ## **Architecture & Design**
 ProtoType link: https://share.proto.io/YY5S7L/
+
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ## **Content**
