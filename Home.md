@@ -45,6 +45,8 @@ This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 
 ## **Sprint 1 / 2 / 3**
+<a href="https://docs.google.com/document/d/1RHPuZes7NlCv_xE_AxLAeJuZklz-NSmTR0IwAjLgwto/edit">Sprint 1 Backlog</a>
+
 Sprint Planning / Goal
 Scrums
 Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
