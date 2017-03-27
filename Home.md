@@ -74,5 +74,5 @@ Reflection on the process used during the project (to be done at the end of the 
 ## **Tools**
 *	Google Docs, Sheets
 *	Android Studio
-*       Proto.io
+*	Proto.io
 *	GitHub
