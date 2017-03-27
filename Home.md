@@ -49,7 +49,7 @@ We need to have access to all the content in one click!
 ## **Sprint 1 / 2 / 3**
 <a href="https://docs.google.com/document/d/1RHPuZes7NlCv_xE_AxLAeJuZklz-NSmTR0IwAjLgwto/edit">Sprint 1 Planning/Goal</a>
 
-<a href="https://docs.google.com/document/d/16_piQqdU1COSGdgJq0iAbQetHK46ldFRIKIH_UZt3jg/edit">Sprint 1 Scrums</a>
+<a href="https://docs.google.com/document/d/16_piQqdU1COSGdgJq0iAbQetHK46ldFRIKIH_UZt3jg/edit">Sprint 1 Scrum Meeting</a>
 
 ## **Demo & Retrospectives (the demo has a video)**
 
