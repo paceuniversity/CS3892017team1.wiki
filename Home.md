@@ -47,16 +47,13 @@ This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 
 ## **Sprint 1 / 2 / 3**
-<a href="https://docs.google.com/document/d/1RHPuZes7NlCv_xE_AxLAeJuZklz-NSmTR0IwAjLgwto/edit">Sprint 1 Backlog</a>
-
-Sprint Planning / Goal
-Scrums
-Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+<a href="https://docs.google.com/document/d/1RHPuZes7NlCv_xE_AxLAeJuZklz-NSmTR0IwAjLgwto/edit">Sprint 1 Planning/Goal</a>
+<a href="https://docs.google.com/document/d/16_piQqdU1COSGdgJq0iAbQetHK46ldFRIKIH_UZt3jg/edit">Sprint 1 Scrums</a>
 
 ## **Demo & Retrospectives (the demo has a video)**
 
 ## **Code**
-Link to the code. Be sure that all team members contribute to the code.
+<a href="https://github.com/paceuniversity/CS3892017team1">Link to the code.</a>
 
 ## **Testing**
 *	Link to bug reports organized by sprint
@@ -74,6 +71,7 @@ Reflection on the process used during the project (to be done at the end of the 
 *	Skype
 
 ## **Tools**
-*	Google Docs
+*	Google Docs, Sheets
 *	Android Studio
+*       Proto.io
 *	GitHub
