@@ -52,6 +52,7 @@ We need to have access to all the content in one click!
 <a href="https://docs.google.com/document/d/16_piQqdU1COSGdgJq0iAbQetHK46ldFRIKIH_UZt3jg/edit">Sprint 1 Scrum Meeting</a>
 
 ## **Demo & Retrospectives (the demo has a video)**
+<a href="https://docs.google.com/document/d/1I5jhurYGJFVD1FWItbIIgC9X19WHc-u_nx_lTXgaIKA/edit">Sprint 1 Demo & Retrospective Doc</a>
 
 ## **Code**
 <a href="https://github.com/paceuniversity/CS3892017team1">Link to the code.</a>
