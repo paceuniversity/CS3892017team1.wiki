@@ -51,6 +51,10 @@ We need to have access to all the content in one click!
 
 <a href="https://docs.google.com/document/d/16_piQqdU1COSGdgJq0iAbQetHK46ldFRIKIH_UZt3jg/edit">Sprint 1 Scrum Meeting</a>
 
+<a href="https://docs.google.com/document/d/17Et9zpoOaX3dl1SxkbSezPnZ5-N6glpFf5fn3-zZ_FI/edit">Sprint 2 Planning/Goal</a>
+
+<a href="https://docs.google.com/document/d/1THSVTufzWiHcH5R1cEeexVm2-H40OstAkxAHDg1dW3w/edit">Sprint 2 Scrum Meeting</a>
+
 ## **Demo & Retrospectives (the demo has a video)**
 <a href="https://docs.google.com/document/d/1I5jhurYGJFVD1FWItbIIgC9X19WHc-u_nx_lTXgaIKA/edit">Sprint 1 Demo & Retrospective Doc</a>
 
