@@ -55,8 +55,12 @@ We need to have access to all the content in one click!
 
 <a href="https://docs.google.com/document/d/1THSVTufzWiHcH5R1cEeexVm2-H40OstAkxAHDg1dW3w/edit">Sprint 2 Scrum Meeting</a>
 
+<a href="https://docs.google.com/document/d/14jdRsRdrnlun09HHv3FcrUYaBf_UoLx4ZLGVhjPPvZo/edit">Sprint 3 Planning/Goal</a>
+
 ## **Demo & Retrospectives (the demo has a video)**
 <a href="https://docs.google.com/document/d/1I5jhurYGJFVD1FWItbIIgC9X19WHc-u_nx_lTXgaIKA/edit">Sprint 1 Demo & Retrospective Doc</a>
+
+<a href="https://docs.google.com/document/d/1EO_pJyoFLZM5_toq9ARZj2_qE-kXmOZ5s7nhtmxA9-0/edit">Sprint 2 Demo & Retrospective Doc</a>
 
 ## **Code**
 <a href="https://github.com/paceuniversity/CS3892017team1">Link to the code.</a>
