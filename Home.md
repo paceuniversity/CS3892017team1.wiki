@@ -66,6 +66,8 @@ We need to have access to all the content in one click!
 
 <a href="https://docs.google.com/document/d/1EO_pJyoFLZM5_toq9ARZj2_qE-kXmOZ5s7nhtmxA9-0/edit">Sprint 2 Demo & Retrospective Doc</a>
 
+<a href="https://docs.google.com/document/d/1QiEpuYNOGxC78CnoQHwj5ljdonqaffUsTa05-QjxpAw/edit?usp=sharing">Sprint 3 Demo & Retrospective Doc</a>
+
 ## **Code**
 <a href="https://github.com/paceuniversity/CS3892017team1">Link to the code.</a>
 
@@ -88,4 +90,6 @@ Reflection on the process used during the project (to be done at the end of the 
 *	Google Docs, Sheets
 *	Android Studio
 *	Proto.io
-*	GitHub
+*	Git/GitHub
+*       Photoshop
+*       Firebase
