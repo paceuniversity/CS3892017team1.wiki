@@ -79,14 +79,16 @@ We need to have access to all the content in one click!
 * 	Auditing report]
 
 ## **Process description**
-Reflection on the process used during the project (to be done at the end of the semester)
+<a href="https://docs.google.com/document/d/1kx8JV-atyf1jN-nm4RWzCvCeotMPj6qnmWye_pCK4pY/edit">Reflection on the process used during the project </a>
 
 ## **Communications**
+
 *	Slack
 *	In-Class meetings
 *	Skype
 
 ## **Tools**
+
 *	Google Docs, Sheets
 *	Android Studio
 *	Proto.io
