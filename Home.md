@@ -81,6 +81,10 @@ We need to have access to all the content in one click!
 ## **Process description**
 <a href="https://docs.google.com/document/d/1kx8JV-atyf1jN-nm4RWzCvCeotMPj6qnmWye_pCK4pY/edit">Reflection on the process used during the project </a>
 
+## **Presentation**
+<a href="https://docs.google.com/presentation/d/1xHhz14_W5ObVMWxrPHpJbLNhAPRDcksJ4nf91uDZl-4/edit?usp=sharing
+">PowerPoint Presentation</a>
+
 ## **Communications**
 
 *	Slack
