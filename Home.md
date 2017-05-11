@@ -41,11 +41,6 @@ BeijingGoer is an app for any tourist to use while visiting Beijing. It will tea
 
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
-## **Content**
-Link to the content (questionnaire, pictures, links etc…)
-This may be in GitHub issues and labelled as Content
-We need to have access to all the content in one click!
-
 ## **Sprint 1 / 2 / 3**
 <a href="https://docs.google.com/document/d/1RHPuZes7NlCv_xE_AxLAeJuZklz-NSmTR0IwAjLgwto/edit">Sprint 1 Planning/Goal</a>
 
@@ -60,7 +55,6 @@ We need to have access to all the content in one click!
 <a href="https://docs.google.com/document/d/1OIPdjMPifYKu0mMhQEFDdvU3sx6PGr80oUWVUnnf5wc/edit?usp=sharing">Sprint 3 Scrum Meeting</a>
 
 
-
 ## **Demo & Retrospectives (the demo has a video)**
 <a href="https://docs.google.com/document/d/1I5jhurYGJFVD1FWItbIIgC9X19WHc-u_nx_lTXgaIKA/edit">Sprint 1 Demo & Retrospective Doc</a>
 
@@ -71,13 +65,6 @@ We need to have access to all the content in one click!
 ## **Code**
 <a href="https://github.com/paceuniversity/CS3892017team1">Link to the code.</a>
 
-## **Testing**
-*	Link to bug reports organized by sprint
-*	Testing report
-*	[Auditing
-*	Red/orange/green status
-* 	Auditing report]
-
 ## **Process description**
 <a href="https://docs.google.com/document/d/1kx8JV-atyf1jN-nm4RWzCvCeotMPj6qnmWye_pCK4pY/edit">Reflection on the process used during the project </a>
 
@@ -87,15 +74,14 @@ We need to have access to all the content in one click!
 
 ## **Communications**
 
-*	Slack
-*	In-Class meetings
-*	Skype
+*       Slack
+*       In-Class Meetings
 
 ## **Tools**
 
-*	Google Docs, Sheets
-*	Android Studio
-*	Proto.io
-*	Git/GitHub
+*       Google Docs, Sheets
+*       Android Studio
+*       Proto.io
+*       Git/Github
 *       Photoshop
 *       Firebase
