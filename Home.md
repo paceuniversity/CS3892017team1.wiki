@@ -72,6 +72,9 @@ Links to all the architecture and design artifacts. Initial design and iteration
 <a href="https://docs.google.com/presentation/d/1xHhz14_W5ObVMWxrPHpJbLNhAPRDcksJ4nf91uDZl-4/edit?usp=sharing
 ">PowerPoint Presentation</a>
 
+## **Poster**
+<a href="http://imgur.com/a/zioSD">Poster</a>
+
 ## **Communications**
 
 *       Slack
