@@ -73,7 +73,6 @@ Links to all the architecture and design artifacts. Initial design and iteration
 ">PowerPoint Presentation</a>
 
 ## **Poster**
-<a href="http://imgur.com/a/zioSD">Poster</a>
 <a href="http://imgur.com/77x2QbX"><img src="http://i.imgur.com/77x2QbX.png" title="source: imgur.com" /></a>
 
 ## **Communications**
